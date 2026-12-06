@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T19:37:13Z",
-  "as_of": "2026-11-26",
-  "stress_index": 50.8,
+  "generated_at": "2026-12-06T19:34:12Z",
+  "as_of": "2026-12-03",
+  "stress_index": 50.5,
   "stress_status": "yellow",
   "warnings": [
     "SEC companyfacts unavailable for MSFT: HTTP Error 403: Forbidden",
@@ -118,11 +118,11 @@
       "name": "US BBB Corporate OAS",
       "category": "Market credit",
       "unit": "bp",
-      "value": 124.0,
-      "date": "2026-11-26",
+      "value": 117.0,
+      "date": "2026-12-03",
       "score": 0.0,
       "status": "green",
-      "percentile": 89.94910941475827,
+      "percentile": 79.38931297709924,
       "source": "FRED",
       "quality": "public",
       "frequency": "Daily",
@@ -143,11 +143,11 @@
       "name": "US High Yield OAS",
       "category": "Market credit",
       "unit": "bp",
-      "value": 377.0,
-      "date": "2026-11-26",
-      "score": 6.75,
+      "value": 348.0,
+      "date": "2026-12-03",
+      "score": 0.0,
       "status": "green",
-      "percentile": 96.81933842239185,
+      "percentile": 90.71246819338423,
       "source": "FRED",
       "quality": "public",
       "frequency": "Daily",
@@ -416,31 +416,6 @@
   ],
   "series": {
     "bbb_oas": [
-      {
-        "date": "2023-11-28",
-        "value": 141.0,
-        "score": 6.11
-      },
-      {
-        "date": "2023-11-29",
-        "value": 138.0,
-        "score": 4.44
-      },
-      {
-        "date": "2023-11-30",
-        "value": 139.0,
-        "score": 5.0
-      },
-      {
-        "date": "2023-12-01",
-        "value": 139.0,
-        "score": 5.0
-      },
-      {
-        "date": "2023-12-04",
-        "value": 138.0,
-        "score": 4.44
-      },
       {
         "date": "2023-12-05",
         "value": 139.0,
@@ -4345,34 +4320,34 @@
         "date": "2026-11-26",
         "value": 124.0,
         "score": 0.0
+      },
+      {
+        "date": "2026-11-27",
+        "value": 122.0,
+        "score": 0.0
+      },
+      {
+        "date": "2026-11-30",
+        "value": 121.0,
+        "score": 0.0
+      },
+      {
+        "date": "2026-12-01",
+        "value": 120.0,
+        "score": 0.0
+      },
+      {
+        "date": "2026-12-02",
+        "value": 118.0,
+        "score": 0.0
+      },
+      {
+        "date": "2026-12-03",
+        "value": 117.0,
+        "score": 0.0
       }
     ],
     "hy_oas": [
-      {
-        "date": "2023-11-28",
-        "value": 390.0,
-        "score": 10.0
-      },
-      {
-        "date": "2023-11-29",
-        "value": 380.0,
-        "score": 7.5
-      },
-      {
-        "date": "2023-11-30",
-        "value": 384.0,
-        "score": 8.5
-      },
-      {
-        "date": "2023-12-01",
-        "value": 387.0,
-        "score": 9.25
-      },
-      {
-        "date": "2023-12-04",
-        "value": 380.0,
-        "score": 7.5
-      },
       {
         "date": "2023-12-05",
         "value": 380.0,
@@ -8277,6 +8252,31 @@
         "date": "2026-11-26",
         "value": 377.0,
         "score": 6.75
+      },
+      {
+        "date": "2026-11-27",
+        "value": 368.0,
+        "score": 4.5
+      },
+      {
+        "date": "2026-11-30",
+        "value": 360.0,
+        "score": 2.5
+      },
+      {
+        "date": "2026-12-01",
+        "value": 351.0,
+        "score": 0.25
+      },
+      {
+        "date": "2026-12-02",
+        "value": 348.0,
+        "score": 0.0
+      },
+      {
+        "date": "2026-12-03",
+        "value": 348.0,
+        "score": 0.0
       }
     ],
     "oracle_5y_cds": [
@@ -9059,36 +9059,6 @@
   "source_cache": {
     "fred": {
       "ig_oas": [
-        {
-          "date": "2023-11-28",
-          "value": 113.99999999999999,
-          "source": "FRED",
-          "quality": "public"
-        },
-        {
-          "date": "2023-11-29",
-          "value": 111.00000000000001,
-          "source": "FRED",
-          "quality": "public"
-        },
-        {
-          "date": "2023-11-30",
-          "value": 111.00000000000001,
-          "source": "FRED",
-          "quality": "public"
-        },
-        {
-          "date": "2023-12-01",
-          "value": 111.00000000000001,
-          "source": "FRED",
-          "quality": "public"
-        },
-        {
-          "date": "2023-12-04",
-          "value": 110.00000000000001,
-          "source": "FRED",
-          "quality": "public"
-        },
         {
           "date": "2023-12-05",
           "value": 111.00000000000001,
@@ -13768,39 +13738,39 @@
           "value": 99.0,
           "source": "FRED",
           "quality": "public"
+        },
+        {
+          "date": "2026-11-27",
+          "value": 97.0,
+          "source": "FRED",
+          "quality": "public"
+        },
+        {
+          "date": "2026-11-30",
+          "value": 96.0,
+          "source": "FRED",
+          "quality": "public"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 95.0,
+          "source": "FRED",
+          "quality": "public"
+        },
+        {
+          "date": "2026-12-02",
+          "value": 94.0,
+          "source": "FRED",
+          "quality": "public"
+        },
+        {
+          "date": "2026-12-03",
+          "value": 93.0,
+          "source": "FRED",
+          "quality": "public"
         }
       ],
       "bbb_oas": [
-        {
-          "date": "2023-11-28",
-          "value": 141.0,
-          "source": "FRED",
-          "quality": "public"
-        },
-        {
-          "date": "2023-11-29",
-          "value": 138.0,
-          "source": "FRED",
-          "quality": "public"
-        },
-        {
-          "date": "2023-11-30",
-          "value": 139.0,
-          "source": "FRED",
-          "quality": "public"
-        },
-        {
-          "date": "2023-12-01",
-          "value": 139.0,
-          "source": "FRED",
-          "quality": "public"
-        },
-        {
-          "date": "2023-12-04",
-          "value": 138.0,
-          "source": "FRED",
-          "quality": "public"
-        },
         {
           "date": "2023-12-05",
           "value": 139.0,
@@ -18486,39 +18456,39 @@
           "value": 124.0,
           "source": "FRED",
           "quality": "public"
+        },
+        {
+          "date": "2026-11-27",
+          "value": 122.0,
+          "source": "FRED",
+          "quality": "public"
+        },
+        {
+          "date": "2026-11-30",
+          "value": 121.0,
+          "source": "FRED",
+          "quality": "public"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 120.0,
+          "source": "FRED",
+          "quality": "public"
+        },
+        {
+          "date": "2026-12-02",
+          "value": 118.0,
+          "source": "FRED",
+          "quality": "public"
+        },
+        {
+          "date": "2026-12-03",
+          "value": 117.0,
+          "source": "FRED",
+          "quality": "public"
         }
       ],
       "hy_oas": [
-        {
-          "date": "2023-11-28",
-          "value": 390.0,
-          "source": "FRED",
-          "quality": "public"
-        },
-        {
-          "date": "2023-11-29",
-          "value": 380.0,
-          "source": "FRED",
-          "quality": "public"
-        },
-        {
-          "date": "2023-11-30",
-          "value": 384.0,
-          "source": "FRED",
-          "quality": "public"
-        },
-        {
-          "date": "2023-12-01",
-          "value": 387.0,
-          "source": "FRED",
-          "quality": "public"
-        },
-        {
-          "date": "2023-12-04",
-          "value": 380.0,
-          "source": "FRED",
-          "quality": "public"
-        },
         {
           "date": "2023-12-05",
           "value": 380.0,
@@ -23202,6 +23172,36 @@
         {
           "date": "2026-11-26",
           "value": 377.0,
+          "source": "FRED",
+          "quality": "public"
+        },
+        {
+          "date": "2026-11-27",
+          "value": 368.0,
+          "source": "FRED",
+          "quality": "public"
+        },
+        {
+          "date": "2026-11-30",
+          "value": 360.0,
+          "source": "FRED",
+          "quality": "public"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 351.0,
+          "source": "FRED",
+          "quality": "public"
+        },
+        {
+          "date": "2026-12-02",
+          "value": 348.0,
+          "source": "FRED",
+          "quality": "public"
+        },
+        {
+          "date": "2026-12-03",
+          "value": 348.0,
           "source": "FRED",
           "quality": "public"
         }
